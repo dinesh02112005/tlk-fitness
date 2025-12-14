@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TLK  FITNESS</title>
+<link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#FF1F1F", // Neon Red
+                        "background-light": "#ffffff",
+                        "background-dark": "#050505", // Deep Black
+                        "surface-dark": "#121212",
+                    },
+                    fontFamily: {
+                        "display": ["Spline Sans", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" },
+                    boxShadow: {
+                        "neon": "0 0 15px rgba(255, 31, 31, 0.6)",
+                        "neon-hover": "0 0 25px rgba(255, 31, 31, 0.9)",
+                    }
+                },
+            },
+        }
+    </script>
+<style>::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #111;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #333;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #FF1F1F;
+        }
+        .hover-lift {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .hover-lift:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111] dark:text-white">
+<div class="fixed top-0 left-0 w-full z-50 bg-white/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-gray-200 dark:border-gray-900">
+<div class="max-w-[1280px] mx-auto px-6 py-4 flex items-center justify-between">
+<div class="flex items-center gap-2">
+  <div class="size-8 flex items-center justify-center">
+    <img
+      src="assets/logo-icon.jpg"
+      alt="TLK Fitness Icon"
+      class="h-8 w-8 object-contain drop-shadow-[0_0_8px_rgba(255,31,31,0.5)]"
+    />
+  </div>
+
+  <h2 class="text-2xl font-black tracking-tighter uppercase italic text-black dark:text-white">
+    TLK <span class="text-primary">Fitness</span>
+  </h2>
+</div>
+
+<div class="hidden lg:flex items-center gap-8">
+<a class="text-sm font-bold uppercase tracking-wide hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-sm font-bold uppercase tracking-wide hover:text-primary transition-colors" href="#">Training</a>
+<a class="text-sm font-bold uppercase tracking-wide hover:text-primary transition-colors" href="#">Programs</a>
+<a class="text-sm font-bold uppercase tracking-wide hover:text-primary transition-colors" href="#">Coaches</a>
+<a class="text-sm font-bold uppercase tracking-wide hover:text-primary transition-colors" href="#">Transformations</a>
+<a class="text-sm font-bold uppercase tracking-wide hover:text-primary transition-colors" href="#">Contact</a>
+</div>
+<button class="bg-primary hover:shadow-neon-hover shadow-neon text-white text-sm font-black uppercase tracking-wider px-6 py-3 rounded-full transition-all duration-300 transform hover:scale-105">
+                Join Now
+            </button>
+<button class="lg:hidden text-[#111] dark:text-white hover:text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+<section class="relative pt-28 pb-16 lg:pt-40 lg:pb-24 px-6 overflow-hidden bg-background-light dark:bg-background-dark">
+<div class="max-w-[1280px] mx-auto grid lg:grid-cols-2 gap-12 items-center">
+<div class="relative z-10 flex flex-col gap-6">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/30 w-fit">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse shadow-[0_0_10px_#FF1F1F]"></span>
+<span class="text-xs font-bold uppercase tracking-wider text-[#111] dark:text-white">New Facility Open</span>
+</div>
+<h1 class="text-5xl lg:text-7xl font-black leading-[0.9] tracking-tighter uppercase italic">
+                    Sculpt Your <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-red-800 drop-shadow-lg">Body.</span><br/>
+                    Elevate Your <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-red-800 drop-shadow-lg">Strength.</span>
+</h1>
+<p class="text-lg text-gray-600 dark:text-gray-400 max-w-lg font-medium leading-relaxed">
+                    Unlock your true potential with expert coaching, state-of-the-art equipment, and a community driven by results.
+                </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="flex items-center gap-2 bg-primary hover:shadow-neon-hover shadow-neon text-white text-base font-black uppercase tracking-wider px-8 py-4 rounded-full transition-all duration-300 transform hover:-translate-y-1">
+<span>Start Training</span>
+<span class="material-symbols-outlined text-lg">arrow_forward</span>
+</button>
+<button class="flex items-center gap-2 bg-white dark:bg-surface-dark border border-gray-200 dark:border-gray-800 hover:border-primary text-[#111] dark:text-white text-base font-bold uppercase tracking-wider px-8 py-4 rounded-full transition-all duration-300 hover:shadow-[0_0_20px_rgba(255,31,31,0.2)]">
+<span>Learn More</span>
+</button>
+</div>
+<div class="flex items-center gap-4 mt-8 pt-8 border-t border-gray-200 dark:border-gray-900">
+<div class="flex -space-x-4">
+<img class="w-10 h-10 rounded-full border-2 border-white dark:border-background-dark object-cover" data-alt="User avatar 1" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJt3GDnTD2Lm5s68mPcRBK_q66kDZ7JQd_QAddGz_Jmhz3t7RzT6l01fLxi8v-x633xYaRAG9ml8roNX4lxuVL4if6lAH4Dj7zzR3EcOHRfkwVmLaQtIIolxCZHs0J2vFzACNJKlu2i5CDzilemut-Xirlpwbs0BytGWuUeih2ND_o64UcCqHB4j4AOZbwLv6UR14285-bzzqkefPPVJuz3jt-ShEwo1Z4rHm11flBdQW25A1ohqJzw5Hpo8Ix1aB236Rxm_42hCk"/>
+<img class="w-10 h-10 rounded-full border-2 border-white dark:border-background-dark object-cover" data-alt="User avatar 2" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLnJjfQk51j94Kwp-kcsbhXcn_KYakG1AKMqNiETNN3ijVjkI2qjMgzCP098b43uFroRc0QjaJtobWaGI9lCnZmgSZba7bt4ZYvsQLp_qt1xp4y26SdVGTH7uqipdY72EjefkPTdrk4bRLCTrxCsSLloA72iQ-9s90xOwBbuNrvOwDRlTGUKZ6TItK96juHdKHLAb8FE4FAkziffGYGqwHr5Z3Kg4cmSUnQw1t-bIZlj3Uw30kcJkq7z8RFuZL_bSGATMO1KRhAww"/>
+<img class="w-10 h-10 rounded-full border-2 border-white dark:border-background-dark object-cover" data-alt="User avatar 3" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhM38ZPr489mmLcD_SbScSebqR3AelMugOU3-LGMyh0uYrbQer2RHc_za90LsdI7BFWBco6GI-nSwlfMDR_AMscjRvKznip9JIh7tNNH-EuIt7vwq2DWXvudJeNllOqibkGZ47DViU_p-sQZsCXt-pT3t2vSGhoIpWQgEV72IfXgQP0h8GRUtIofo6Td-AK3DzhWNcAHv4a4MpRCZS-Ie0mgX0N0vWOCoEpPChNUfJed8g5YeWot9k3mDiT9DuowGx3ieA_Hq2fpk"/>
+<div class="w-10 h-10 rounded-full border-2 border-white dark:border-background-dark bg-primary flex items-center justify-center text-[10px] font-bold text-white shadow-neon">+2k</div>
+</div>
+<div>
+<div class="flex text-primary text-sm drop-shadow-[0_0_5px_rgba(255,31,31,0.5)]">
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+</div>
+<p class="text-xs font-semibold text-gray-500 dark:text-gray-500">Trusted by athletes worldwide</p>
+</div>
+</div>
+</div>
+<div class="relative lg:h-[600px] flex items-center justify-center">
+<div class="absolute inset-0 bg-primary/20 blur-[120px] rounded-full z-0 opacity-80"></div>
+<div class="relative z-10 w-full h-full rounded-[2.5rem] overflow-hidden shadow-2xl rotate-2 hover:rotate-0 transition-all duration-700 ease-out group border border-gray-800/50">
+<img
+  class="w-full h-full object-cover scale-110 group-hover:scale-100 transition-transform duration-700"
+  data-alt="Muscular athlete lifting weights in a modern gym"
+  src="images/hero1.jpg"
+/>
+<div class="absolute bottom-8 left-8 bg-white/90 dark:bg-black/80 backdrop-blur-md p-4 rounded-2xl shadow-lg border-l-4 border-primary">
+<p class="text-xs text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-1">Current Goal</p>
+<div class="flex items-center gap-3">
+<div class="p-2 bg-primary/20 rounded-full text-primary animate-pulse">
+<span class="material-symbols-outlined">monitor_heart</span>
+</div>
+<div>
+<p class="font-bold text-lg leading-none dark:text-white">145 BPM</p>
+<p class="text-xs font-medium text-gray-400">Heart Rate</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-10 border-y border-gray-100 dark:border-gray-900 bg-white dark:bg-[#0a0a0a]">
+<div class="max-w-[1280px] mx-auto px-6">
+<p class="text-center text-sm font-bold text-gray-400 uppercase tracking-widest mb-8">Powering world-class athletes</p>
+<div class="flex flex-wrap justify-center gap-12 lg:gap-20 opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
+<div class="flex items-center gap-2 text-xl font-bold font-display dark:text-white hover:text-primary transition-colors"><span class="material-symbols-outlined text-3xl">token</span> ATHLETA</div>
+<div class="flex items-center gap-2 text-xl font-bold font-display dark:text-white hover:text-primary transition-colors"><span class="material-symbols-outlined text-3xl">bolt</span> VOLT</div>
+<div class="flex items-center gap-2 text-xl font-bold font-display dark:text-white hover:text-primary transition-colors"><span class="material-symbols-outlined text-3xl">deployed_code</span> MATRIX</div>
+<div class="flex items-center gap-2 text-xl font-bold font-display dark:text-white hover:text-primary transition-colors"><span class="material-symbols-outlined text-3xl">diamond</span> ROGUE</div>
+<div class="flex items-center gap-2 text-xl font-bold font-display dark:text-white hover:text-primary transition-colors"><span class="material-symbols-outlined text-3xl">sports_gymnastics</span> GYMSHARK</div>
+</div>
+</div>
+</section>
+<section class="py-20 px-6 bg-gray-50 dark:bg-[#0a0a0a]">
+<div class="max-w-[1280px] mx-auto">
+<div class="flex flex-col lg:flex-row justify-between items-end mb-16 gap-6">
+<div class="max-w-2xl">
+<h2 class="text-4xl lg:text-5xl font-black uppercase italic tracking-tighter mb-4 text-[#111] dark:text-white">Inspired to Become Your <span class="text-primary drop-shadow-[0_2px_0px_rgba(0,0,0,1)]">Best Self</span></h2>
+<p class="text-gray-600 dark:text-gray-400 text-lg">Comprehensive support for your fitness journey with scientifically backed methods.</p>
+</div>
+<a class="text-primary font-bold uppercase tracking-wider hover:text-red-400 hover:underline underline-offset-4 flex items-center gap-1 transition-colors" href="#">
+                    View all benefits <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<div class="group bg-white dark:bg-surface-dark p-8 rounded-[2rem] border border-transparent hover:border-primary transition-all duration-300 shadow-sm hover:shadow-neon hover-lift">
+<div class="w-14 h-14 bg-primary/10 group-hover:bg-primary rounded-2xl flex items-center justify-center mb-6 text-primary group-hover:text-white group-hover:shadow-neon group-hover:rotate-12 transition-all duration-300">
+<span class="material-symbols-outlined text-3xl">restaurant</span>
+</div>
+<h3 class="text-xl font-bold mb-2 dark:text-white">Nutrition Guidance</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400">Custom meal plans tailored to your specific metabolic needs.</p>
+</div>
+<div class="group bg-white dark:bg-surface-dark p-8 rounded-[2rem] border border-transparent hover:border-primary transition-all duration-300 shadow-sm hover:shadow-neon hover-lift">
+<div class="w-14 h-14 bg-primary/10 group-hover:bg-primary rounded-2xl flex items-center justify-center mb-6 text-primary group-hover:text-white group-hover:shadow-neon group-hover:rotate-12 transition-all duration-300">
+<span class="material-symbols-outlined text-3xl">badge</span>
+</div>
+<h3 class="text-xl font-bold mb-2 dark:text-white">Expert Trainers</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400">Certified coaching from professionals who live and breathe fitness.</p>
+</div>
+<div class="group bg-white dark:bg-surface-dark p-8 rounded-[2rem] border border-transparent hover:border-primary transition-all duration-300 shadow-sm hover:shadow-neon hover-lift">
+<div class="w-14 h-14 bg-primary/10 group-hover:bg-primary rounded-2xl flex items-center justify-center mb-6 text-primary group-hover:text-white group-hover:shadow-neon group-hover:rotate-12 transition-all duration-300">
+<span class="material-symbols-outlined text-3xl">monitoring</span>
+</div>
+<h3 class="text-xl font-bold mb-2 dark:text-white">Progress Tracking</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400">Real-time analytics and data visualization of your improvements.</p>
+</div>
+<div class="group bg-white dark:bg-surface-dark p-8 rounded-[2rem] border border-transparent hover:border-primary transition-all duration-300 shadow-sm hover:shadow-neon hover-lift">
+<div class="w-14 h-14 bg-primary/10 group-hover:bg-primary rounded-2xl flex items-center justify-center mb-6 text-primary group-hover:text-white group-hover:shadow-neon group-hover:rotate-12 transition-all duration-300">
+<span class="material-symbols-outlined text-3xl">fitness_center</span>
+</div>
+<h3 class="text-xl font-bold mb-2 dark:text-white">Personalized Workout</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400">Routines designed specifically for your body type and goals.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 px-6 bg-white dark:bg-black">
+<div class="max-w-[1280px] mx-auto">
+<h2 class="text-4xl lg:text-5xl font-black uppercase italic tracking-tighter mb-12 text-center text-[#111] dark:text-white">Discover What Sets Us Apart</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 h-auto lg:h-[500px]">
+<div class="relative group rounded-[2rem] overflow-hidden cursor-pointer h-[300px] lg:h-auto border border-gray-800">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Intense cardio workout session" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnMin_uRGhpWPmnknHOfxOs8ynan4yw5K6JWzQezsi4Bnv8BbyZ8Poe_DMBdZ2MI5t_XLcZ_dcAMP4Pca6iRpEDOJfwmyhgJy5XfX30Y7_ZU2Pi5vqCDmLzTkYPgRwVzojsin9wR3ARZxcywpA3IF1m1bikyWDbx-QXZif13023DzuLeD0fMvZVKUCry_V3oN61q7Zlt3Bt3UFdCKrSQhZCNnjjQcU-hcYBDZxP48-G9bB-MRIukFoMzB5jCjiTpaZGOq7MPOVr-Y"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent opacity-90"></div>
+<div class="absolute bottom-0 left-0 w-full p-6 border-b-4 border-transparent group-hover:border-primary transition-colors duration-300 bg-black/40 backdrop-blur-sm">
+<h3 class="text-white text-2xl font-black uppercase italic mb-1 group-hover:text-primary transition-colors">Cardio Training</h3>
+<p class="text-gray-300 text-sm opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300">Boost endurance &amp; stamina</p>
+</div>
+</div>
+<div class="relative group rounded-[2rem] overflow-hidden cursor-pointer h-[300px] lg:h-auto lg:col-span-2 border border-gray-800">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Muscular man lifting heavy weights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4qdwK70t-MAMRy1Hf3zUZUWlyfh88aLeRH5UDh4wHa6lIJHZna-rIAznag6mUM_y1iUpFaZtHNW0RIjthJcnPooMlkmTkTkKCUaGJA6jl3AhZhJBGXQtRM_t2ZQfqh6YzkuNowtGAdD4dNK85gfXDCDv4NdDTAhqk3_TL47SeVaNApBJg2JMxn4UxzSEn0gh45fDomdYBf4cZy0qAIpNZm93Ktio1cElMYuaG8pALC73hDUevenSDiyZPX1-t4toqMVWu_EDK6xM"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent opacity-90"></div>
+<div class="absolute bottom-0 left-0 w-full p-6 border-b-4 border-transparent group-hover:border-primary transition-colors duration-300 bg-black/40 backdrop-blur-sm">
+<h3 class="text-white text-2xl font-black uppercase italic mb-1 group-hover:text-primary transition-colors">Strength Building</h3>
+<p class="text-gray-300 text-sm opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300">Heavy lifting for maximum gains</p>
+</div>
+</div>
+<div class="relative group rounded-[2rem] overflow-hidden cursor-pointer h-[300px] lg:h-auto border border-gray-800">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="High intensity interval training class" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8VE6__52OWoj8TVLWnBo-VYN2C0LkbyimFZymp6r8jmMe7hImGFCZM_p8Dsnkufd8z8t8Fm8dspdSG85TqXnHfgop98tc5TgbSuN6PUGllve513jQCLjk4aBIlKLT30KGcIdqB0AcdTXUGW0JM0KfB3RBqIlFX2urNZuk0Xcz42W-CzwTudQNl22fC6EKPaDaIwD_ZBmooL_-XLNhHEuytyKpWwPydhYAn7QWbGF8KfQmVkgd3yfFyTzX_gClSxEh622wb5W5Epw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent opacity-90"></div>
+<div class="absolute bottom-0 left-0 w-full p-6 border-b-4 border-transparent group-hover:border-primary transition-colors duration-300 bg-black/40 backdrop-blur-sm">
+<h3 class="text-white text-2xl font-black uppercase italic mb-1 group-hover:text-primary transition-colors">HIIT Workouts</h3>
+<p class="text-gray-300 text-sm opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300">Burn fat fast &amp; efficiently</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 px-6 bg-gray-50 dark:bg-[#050505]">
+<div class="max-w-[1280px] mx-auto">
+<h2 class="text-4xl lg:text-5xl font-black uppercase italic tracking-tighter mb-12 text-[#111] dark:text-white">Train Smarter,<br/>Unleash Your <span class="bg-primary px-2 text-white shadow-neon transform -skew-x-6 inline-block">Potential</span></h2>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+<div class="relative group aspect-square rounded-2xl overflow-hidden cursor-pointer border border-transparent hover:border-primary/50">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Barbell basics training" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqcbRxdVQZEWBbUKrKMGC8iJZX1gMKv5mHeKopTnQXJse9-PonMh38jXHpgpRLP6L_0ikVZAU2_7NoqyPgkA1-Kk11_Mh3WraZWuZek2OR6n8IXAWDmxOM1tlubaSULJBIjNLiFbSEPkVUr5Drlo2fCMjrTw3Tme0cnGFVUM5U1wuGuezyI0H6Gyz7jvTJYXMHP0T0sLAILRKg1PxGH1i9W3w5hCFfbL39psCc2HODmyrSiebul_7xBmDErZjNENZNibjOZ729h9Y"/>
+<div class="absolute inset-0 bg-primary/80 opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex items-center justify-center">
+<h3 class="text-2xl font-black uppercase text-white transform scale-90 group-hover:scale-100 transition-transform duration-300">Barbell Basics</h3>
+</div>
+</div>
+<div class="relative group aspect-square rounded-2xl overflow-hidden cursor-pointer border border-transparent hover:border-primary/50">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Kettlebell masterclass training" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEMoKp9Aj7OF8ZPFqAczIDcY0bqKpEi9Z3m2czwE3s2crUUXjW7kUGENPTT2QFwEbN98YuXjf4quPa0hSHE2ep6Gy5AwqDcOrBep4ha7oeYIVaGain7VGwDkDZuhbFIHx_9xcRF1S2WuCgwUwZYOlE0Qd2-fEPA1hqQRsRuV8rfeqmw5ZHI3y2rpOewAqpSm3QUhU9zpGfB4akZTnIZVGfFlsIg4y9tDrkTV4_QXnEey0ZXaaMvDcOpw1YHAvisOX-Nl1pVIqHc-4"/>
+<div class="absolute inset-0 bg-primary/80 opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex items-center justify-center">
+<h3 class="text-2xl font-black uppercase text-white transform scale-90 group-hover:scale-100 transition-transform duration-300">Kettlebell</h3>
+</div>
+</div>
+<div class="relative group aspect-square rounded-2xl overflow-hidden cursor-pointer border border-transparent hover:border-primary/50">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Cardio boost treadmill running" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARWaKIJxuI4joXb7BdYkrmirY1YOd7vMDEyY0WdumzJBUfIjI6-_xVMDFRWP9eg2RL0yNkZCddAnR5Rx0Je8ApRd1_yIiLFcXPCk6jfXUhxbiu_HPBtAYgDejtyi6Y-xbCg3eZ6r4TDznU-O0wSN-YwA89_2XJznTYY-t5-9BJjHVFCLaBwHOIWg9d-Wk5Kq6rNsSTrrK8IH_gLgCPOt-9YOuW6oTE56RGNCwJPhc3F81_l0njuEsgS2UDDJUFCaVUDKaKwQqIojo"/>
+<div class="absolute inset-0 bg-primary/80 opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex items-center justify-center">
+<h3 class="text-2xl font-black uppercase text-white transform scale-90 group-hover:scale-100 transition-transform duration-300">Cardio Boost</h3>
+</div>
+</div>
+<div class="relative group aspect-square rounded-2xl overflow-hidden cursor-pointer border border-transparent hover:border-primary/50">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Hypertrophy muscle building" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDURWGiQPCLWO-e9qoIBjG5eLi8B9r-x9iHU9SvHxOGAsoBNRVcoZHwLR_ridQQ3_816rWwth0fuMrLNjsP7XOwYZspBrYNSvih54JgM1We66TAeToNUptbwRefYWPYJBX_bnylXdn6YMBuZu2HzpSSnSIDbyHnxXvcxAh9N26ZZE4YLBKvc8kcDEg1sFPuZK5XavjNl0Y5dAk5lEerCq8GSCBcPe6N4PMAT4IM3LW415YN3587sK1Wt9POmeJXei5VlkFEAcYECcE"/>
+<div class="absolute inset-0 bg-primary/80 opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex items-center justify-center">
+<h3 class="text-2xl font-black uppercase text-white transform scale-90 group-hover:scale-100 transition-transform duration-300">Hypertrophy</h3>
+</div>
+</div>
+<div class="relative group aspect-square rounded-2xl overflow-hidden cursor-pointer border border-transparent hover:border-primary/50">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Battle rope training" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCL3agr9ofjyb4D_HCiw1wSsi98wd-JaTZ6_5Es_ri8f8_U8pJe3HblG9S_n9vMeGfIs2w8_IaIpmO8XGDIq3cIOgYteT-1Y2a7yzoAgjbhmXndHVWg_APfl002Zai-aOb9yK3L3nJUPijxAGHX5xbt3Tp2xxx4dbduRZTsOaPCp7aO-dA7aOHYP9UvRFBS80QhY-2sNtyTDDfbdm-Y0vYZz_-8NL204SGL5BixkuIk8ZTjNvhuSBguF5G7TU5vPyHc2x1xh2O6nhM"/>
+<div class="absolute inset-0 bg-primary/80 opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex items-center justify-center">
+<h3 class="text-2xl font-black uppercase text-white transform scale-90 group-hover:scale-100 transition-transform duration-300">Rope Training</h3>
+</div>
+</div>
+<div class="relative group aspect-square rounded-2xl overflow-hidden cursor-pointer border border-transparent hover:border-primary/50">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="TRX Suspension Training" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIyzG1WrEqEm7GvsTqx8gEKIXbqGkWmREUojoQ0xIS5CMWPBVSI-yLkreHHNpSG4G5xAQb0skCEtGjWVQhpAsCbIKMM4Rb_Kiw3egAxqffDakxF5JRxg2Gc3-6R8JvGUBaprz7bpXN5t3j9juu1U2q8nuc_2yE4vSuByfafU5CF6jAZE8w3tgTj1xrzBWZ9NHzJeGjefk8VwrfK4mCJASzHWvX6qDCicqzPmK5El_nmw9VtDwF31i7zg4HtMX4xYEmoPqJid6lATo"/>
+<div class="absolute inset-0 bg-primary/80 opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex items-center justify-center">
+<h3 class="text-2xl font-black uppercase text-white transform scale-90 group-hover:scale-100 transition-transform duration-300">TRX Suspension</h3>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 px-6 bg-[#000000] text-white">
+<div class="max-w-[1280px] mx-auto">
+<div class="flex flex-col md:flex-row gap-12 items-center mb-16">
+<div class="flex-1">
+<h2 class="text-4xl lg:text-6xl font-black uppercase italic tracking-tighter mb-6 leading-none">Your Fitness. Your Goals. <span class="text-primary text-shadow-neon">Your Expertise.</span></h2>
+<p class="text-gray-400 text-lg max-w-xl">Join a community where success isn't just a possibility, it's the standard. See real people achieving real results.</p>
+</div>
+<div class="flex-none">
+<button class="bg-transparent border border-primary text-primary hover:bg-primary hover:text-white hover:shadow-neon px-8 py-4 rounded-full font-bold uppercase tracking-wider transition-all duration-300">
+                        View Transformations
+                    </button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="relative rounded-[3rem] overflow-hidden group border border-gray-900 hover:border-primary transition-colors duration-300">
+<div class="aspect-[3/4] w-full">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="Male athlete showing muscle progress" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFaAyr0XED_ZFzwc0c3dUjanaU9wa1poLBfXTFgPn-4EXytle92u7i-P4dOiFHk0zTVnmH1Pgm9vRXlwAtIYRdvgbPBHXBMkp7nVDDRPkriywFM0ogBPMO34Y8exXFLlJ_InBMSsVD-EiGB1J8wNU6E0cDRHgXfglscaBAwNgZqFGkfgyo7waRMmhZBSJbzPsfKDyA_Y7EL7eRChk5TJg6kN94AcIFnzxeoQ3x4zINOx__3h2a7709s5NwoYb6Rgfl75pyt6BIMZQ"/>
+</div>
+<div class="absolute bottom-0 left-0 w-full p-8 bg-gradient-to-t from-black via-black/80 to-transparent">
+<p class="text-primary font-bold mb-1 shadow-black drop-shadow-md">Lost 20 lbs</p>
+<h3 class="text-2xl font-bold uppercase text-white">Marcus J.</h3>
+</div>
+</div>
+<div class="relative rounded-[3rem] overflow-hidden group md:-mt-12 border-4 border-primary shadow-neon">
+<div class="aspect-[3/4] w-full">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="Female athlete showing muscle tone" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7ktSIu3txThsZcD38HSFpfUH2iCtyBxQkGpAeww5h5Vo08_TSW9iwiS4YHq0W1s-ZifVKYbwAnaOz66DCJvpzjIFXuK8GIG2si--95Hr2pFwNO7TVDPRpb0ociADCeelBoF4he44onGk1YZBvanqDLht7brLW0fUzjyrxYYFAASNRK7ZClliA15zUTqhxAtaYIRtgTml0WaBhT5ZYrDgBe0Kh4rCn4UMORtTgekbU69UdhjxoOSaPi7xHy5yRKHRUfdUEcGDEkRE"/>
+</div>
+<div class="absolute bottom-0 left-0 w-full p-8 bg-gradient-to-t from-black via-black/80 to-transparent">
+<p class="text-primary font-bold mb-1 shadow-black drop-shadow-md">Gained Strength</p>
+<h3 class="text-2xl font-bold uppercase text-white">Sarah K.</h3>
+</div>
+</div>
+<div class="relative rounded-[3rem] overflow-hidden group border border-gray-900 hover:border-primary transition-colors duration-300">
+<div class="aspect-[3/4] w-full">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="Athlete boxing in ring" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLrhZzxooGsyoAkCc1bOV94M_tjNWABpgcWbyNSg_5KDA_Yl3bLrcsKNu9ExH442vDHsBYJ6LujwmyMWQf6MNgBaNJGG-roi2GhVXwfwRTqRkDUVsPIvBgJoOBgXaq28TtjXDh66B6FN61zaBL06VD4qvRo8_kIgU_FIauPNw3prdmkpY1UB1PmMRv-DrHAJjmPQ9dmzk7SKLxwNsXDAQH9lQKbwTfh8KhzTDNDAeE5udNnq73EECilKfBAl3mBvq9LWjb6-8xsE4"/>
+</div>
+<div class="absolute bottom-0 left-0 w-full p-8 bg-gradient-to-t from-black via-black/80 to-transparent">
+<p class="text-primary font-bold mb-1 shadow-black drop-shadow-md">Pro Fighter</p>
+<h3 class="text-2xl font-bold uppercase text-white">David R.</h3>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 px-6 bg-gray-50 dark:bg-background-dark">
+<div class="max-w-[1280px] mx-auto">
+<h2 class="text-3xl lg:text-4xl font-black uppercase italic text-center mb-16 text-[#111] dark:text-white">Success Stories, <span class="text-primary drop-shadow-[0_0_10px_rgba(255,31,31,0.5)]">Our Inspiration</span></h2>
+<div class="grid lg:grid-cols-3 gap-8">
+<div class="lg:col-span-2 bg-white dark:bg-surface-dark p-10 rounded-[2.5rem] shadow-sm hover:shadow-lg transition-shadow border border-gray-100 dark:border-gray-800 relative group hover:border-primary/30">
+<span class="material-symbols-outlined text-6xl text-primary/20 absolute top-8 right-8">format_quote</span>
+<div class="flex flex-col h-full justify-between gap-6">
+<p class="text-xl lg:text-2xl font-medium leading-relaxed dark:text-gray-200">"The coaches at Iron Gym didn't just give me a workout plan; they taught me how to live a healthier life. The energy in this place is unmatched. I've never felt stronger."</p>
+<div class="flex items-center gap-4">
+<img class="w-14 h-14 rounded-full object-cover border-2 border-primary shadow-neon" data-alt="Portrait of Jessica M." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgZ1YM8wi2w2L74kMC6w3tDmTpyCerwStFNawPmE28O_ed4xp-05raE7I8yZKWv6pOPEaMP6FUjH-ZhQxBAT0ygDqEOQ2BLUtxcE8FvW8-_VMj46pVbVpKnIGwCO-oJi22dgDk83WKLDsDVa2Sk-6l_DfqLSfDTJCLMPLzdBLt28CFK7dx-_sSiE6V_vf2Az0_W6rftIv4FQ-Oz1Yu0SORAejfFgqvyZUBUqVikIWQ1fQG82Z6JWLb1LC77I7k2bgu71DI3wRV634"/>
+<div>
+<h4 class="font-bold text-lg dark:text-white">Jessica M.</h4>
+<p class="text-sm text-gray-500 dark:text-gray-400">Member since 2021</p>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-8">
+<div class="bg-white dark:bg-surface-dark p-8 rounded-[2rem] shadow-sm hover:shadow-lg transition-shadow border border-gray-100 dark:border-gray-800 flex-1 hover:border-primary/30">
+<div class="flex gap-1 text-primary mb-3">
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+</div>
+<p class="text-gray-600 dark:text-gray-300 mb-4">"Absolutely top-tier equipment and cleanliness. It's the highlight of my day."</p>
+<p class="font-bold text-sm uppercase tracking-wide dark:text-white">- Michael T.</p>
+</div>
+<div class="bg-white dark:bg-surface-dark p-8 rounded-[2rem] shadow-sm hover:shadow-lg transition-shadow border border-gray-100 dark:border-gray-800 flex-1 hover:border-primary/30">
+<div class="flex gap-1 text-primary mb-3">
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+</div>
+<p class="text-gray-600 dark:text-gray-300 mb-4">"I lost 15kg in 3 months. The personalized program works wonders!"</p>
+<p class="font-bold text-sm uppercase tracking-wide dark:text-white">- Emily R.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 px-6 relative overflow-hidden">
+<div class="absolute inset-0 bg-primary/90"></div>
+<div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-20"></div>
+<div class="relative z-10 max-w-[800px] mx-auto text-center">
+<h2 class="text-4xl lg:text-6xl font-black uppercase italic tracking-tighter mb-4 text-white drop-shadow-md">Connect · Engage · Transform</h2>
+<p class="text-white/90 text-lg mb-10 font-medium">Ready to start your journey? Sign up for a free consultation today.</p>
+<form class="flex flex-col md:flex-row gap-4 max-w-lg mx-auto">
+<input class="flex-1 px-6 py-4 rounded-full border-2 border-white/20 bg-white/10 placeholder-white/70 text-white focus:outline-none focus:bg-white focus:text-black focus:ring-0 font-bold transition-all backdrop-blur-sm" placeholder="Enter your email address" type="email"/>
+<button class="bg-black text-white border-2 border-black px-8 py-4 rounded-full font-black uppercase tracking-wider hover:bg-white hover:text-primary hover:border-white transition-all duration-300 shadow-xl" type="button">Submit</button>
+</form>
+</div>
+</section>
+<footer class="bg-background-dark text-white pt-20 pb-10 px-6 border-t border-gray-900">
+<div class="max-w-[1280px] mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+<div>
+<div class="flex items-center gap-2 mb-6">
+<span class="material-symbols-outlined text-primary text-3xl shadow-neon rounded-full">fitness_center</span>
+<h2 class="text-2xl font-black uppercase italic">TLK <span class="text-primary">Fitness</span></h2>
+</div>
+<p class="text-gray-400 text-sm leading-relaxed mb-6">Premium fitness facility dedicated to shaping your body and mind through expert guidance and world-class equipment.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-gray-900 flex items-center justify-center hover:bg-primary hover:text-white hover:shadow-neon transition-all duration-300" href="#">
+<span class="material-symbols-outlined text-xl">thumb_up</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-gray-900 flex items-center justify-center hover:bg-primary hover:text-white hover:shadow-neon transition-all duration-300" href="#">
+<span class="material-symbols-outlined text-xl">photo_camera</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-gray-900 flex items-center justify-center hover:bg-primary hover:text-white hover:shadow-neon transition-all duration-300" href="#">
+<span class="material-symbols-outlined text-xl">smart_display</span>
+</a>
+</div>
+</div>
+<div>
+<h3 class="text-lg font-bold uppercase mb-6 tracking-wider text-white">Quick Links</h3>
+<ul class="space-y-4 text-gray-400 text-sm">
+<li><a class="hover:text-primary hover:translate-x-1 inline-block transition-all" href="#">About Us</a></li>
+<li><a class="hover:text-primary hover:translate-x-1 inline-block transition-all" href="#">Our Team</a></li>
+<li><a class="hover:text-primary hover:translate-x-1 inline-block transition-all" href="#">Careers</a></li>
+<li><a class="hover:text-primary hover:translate-x-1 inline-block transition-all" href="#">Press &amp; Media</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-lg font-bold uppercase mb-6 tracking-wider text-white">Programs</h3>
+<ul class="space-y-4 text-gray-400 text-sm">
+<li><a class="hover:text-primary hover:translate-x-1 inline-block transition-all" href="#">Body Building</a></li>
+<li><a class="hover:text-primary hover:translate-x-1 inline-block transition-all" href="#">Weight Loss</a></li>
+<li><a class="hover:text-primary hover:translate-x-1 inline-block transition-all" href="#">CrossFit</a></li>
+<li><a class="hover:text-primary hover:translate-x-1 inline-block transition-all" href="#">Yoga &amp; Pilates</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-lg font-bold uppercase mb-6 tracking-wider text-white">Contact Us</h3>
+<ul class="space-y-4 text-gray-400 text-sm">
+<li class="flex items-start gap-3 group">
+<span class="material-symbols-outlined text-primary shrink-0 group-hover:shadow-neon rounded-full transition-all">location_on</span>
+<span class="group-hover:text-white transition-colors">No 5/2 A, Teena Tower-Ramanujar Nagar, Sriperumbudur, Janchipuram, 602105.</span>
+</li>
+<li class="flex items-center gap-3 group">
+<span class="material-symbols-outlined text-primary shrink-0 group-hover:shadow-neon rounded-full transition-all">call</span>
+<span class="group-hover:text-white transition-colors">+91 94862 90016</span>
+</li>
+<li class="flex items-center gap-3 group">
+<span class="material-symbols-outlined text-primary shrink-0 group-hover:shadow-neon rounded-full transition-all">mail</span>
+<span class="group-hover:text-white transition-colors">tlkfitness@gmail.com</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="border-t border-gray-900 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-gray-600 text-sm">© 2025 TLK Fitness. All rights reserved.</p>
+<div class="flex gap-6 text-sm text-gray-600">
+<a class="hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-primary transition-colors" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+
+</body></html>
